@@ -1,0 +1,9 @@
+version: 0.2
+phases:
+  build:
+    commands:
+      - echo "$CODEBUILD_RESOLVED_SOURCE_VERSION" > version.txt
+      - grep -q "<h1>" index.html
+artifacts:
+  files:
+    - '**/*'
